@@ -1,2 +1,3 @@
 this is demo git 
 adding new file 
+git commit means it save the file and give us unique id 
